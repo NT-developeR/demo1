@@ -1,0 +1,4 @@
+# Created by cloud-init v. 24.4.1-0ubuntu0~20.04.3 on Mon, 22 Sep 2025 16:41:23 +0000
+
+# User rules for nt071286
+nt071286 ALL=(ALL) NOPASSWD:ALL
